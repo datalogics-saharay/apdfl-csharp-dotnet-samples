@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The PDFInteger.LongValue accessor demonstrated here (APDFL-6717) is not
+         yet in a released package, so this sample references a local DLE build
+         that contains it. Dependent native DLLs resolve from the same directory
+         via PATH at run time (see the README).
+
+         Once the fix ships, replace the Reference below with the released
+         package: <PackageReference Include="Adobe.PDF.Library.LM.NET" Version="18.*" /> -->
+    <Reference Include="Datalogics.PDFL">
+      <HintPath>C:\Users\saharay\dle\build\release-x86_64\generators\Datalogics.PDFL.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
